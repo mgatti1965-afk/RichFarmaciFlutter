@@ -63,9 +63,9 @@ tasks.configureEach {
             val outDir = project.layout.buildDirectory.dir("outputs/flutter-apk").get().asFile
             if (apkDir.exists()) {
                 outDir.mkdirs()
-                outDir.listFiles()
-                    ?.filter { it.isFile && it.name.startsWith("RichFarmaci-") && it.name.endsWith("-$buildType.apk") }
-                    ?.forEach { it.delete() }
+                // outDir.listFiles()
+                //     ?.filter { it.isFile && it.name.startsWith("RichFarmaci-") && it.name.endsWith("-$buildType.apk") }
+                //     ?.forEach { it.delete() }
                 apkDir.listFiles()
                     ?.filter { it.isFile && it.name.startsWith("app-") && it.name.endsWith("-$buildType.apk") }
                     ?.forEach { srcApk ->
